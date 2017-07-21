@@ -6,7 +6,7 @@
 
 [3. Contexto do Sistema](#3-contexto-do-sistema)
 
-[4. Desenho do Sistema](#4-controles)
+[4. Desenho do Sistema](#4-desenho-do-sistema)
 
 [5. Descrição das Funcionalidades](#5-descrição-das-funcionalidades)
 
@@ -51,7 +51,7 @@ Este documento tem por objetivo descrever os aspectos técnicos do jogo IHQuiz.
 
 <p align="justify">O diagrama abaixo permite visualizar como funcionará a arquitetura do sistema, bem como a comunicação entre as camadas.
 
-
+![arquitetura_ihquiz](https://user-images.githubusercontent.com/8144779/28481393-1b1bc508-6e3b-11e7-92ea-6f2cf9c280d4.png)
 
 ## 2.3 Serviços de infraestrutura
 

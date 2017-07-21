@@ -1,14 +1,14 @@
 # Índice
 
-##### [1. Introdução](#1-introdução)
+[1. Introdução](#1-introdução)
 
-##### [2. Gameplay](#2-gameplay)
+[2. Gameplay](#2-gameplay)
 
-##### [3. Personagens](#3-personagens)
+[3. Personagens](#3-personagens)
 
-##### [4. Controles](#4-controles)
+[4. Controles](#4-controles)
 
-##### [5. Interface](#5-interface)
+[5. Interface](#5-interface)
 
 # 1. Introdução
 
